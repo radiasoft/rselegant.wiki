@@ -1,5 +1,3 @@
-# The 'elegant' example: alphaMagnet
-
 ## Original files
 https://github.com/radiasoft/elegant/tree/master/examples/alphaMagnet
 
