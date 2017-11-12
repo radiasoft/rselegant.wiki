@@ -22,3 +22,7 @@ Anyone is welcome to give it a try and document their efforts here:
      If things look reasonable, then go to the 'Visualization' tab:
      Click the 'Start New Simulation' button in the 'Simulation Status' box.
      It the results don't make sense, create a Sirepo issue (see above).
+
+     At any point, if you decide to stop, please paste your simulation URL
+        below the "## Sirepo simulation" header above.
+     Just copy the URL out of your browser, edit this page, and paste.
