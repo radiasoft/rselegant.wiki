@@ -1,5 +1,5 @@
 ## Original files
-https://github.com/radiasoft/elegant/tree/master/examples/pulsedSextInjection
+https://github.com/radiasoft/elegant/tree/master/examples/responseMatrixFit1
 
 ## Sirepo simulation (make your own copy and start simulating!)
 Not yet available.
