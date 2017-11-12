@@ -25,4 +25,7 @@ Anyone is welcome to give it a try and document their efforts here:
 
      At any point, if you decide to stop, please paste your simulation URL
         below the "## Sirepo simulation" header above.
-     Just copy the URL out of your browser, edit this page, and paste.
+     Copy the URL from your browser, click the 'Edit' button above, then paste.
+     (...or click the cogwheel icon & select 'Simulation Documentation URL'.)
+     Then, please delete all of this text and document the status of your efforts.
+     You can look at the other example pages to see how the status is documented.
