@@ -1,5 +1,6 @@
 ## Original files
 https://github.com/radiasoft/elegant/tree/master/examples/PAR/chromTracking2
+https://github.com/radiasoft/elegant/blob/master/examples/PAR/Notebook
 
 ## Sirepo simulation (make your own copy and start simulating!)
 Not yet available.
