@@ -1,5 +1,3 @@
-***The 'elegant' code***
-
 **Official examples**
 * [[alphaMagnet]]
 * [[APSRing]]
@@ -23,7 +21,7 @@
 * [[couplingCorrection2-couplingCorrTemplate1]]
 * [[couplingCorrection2-couplingCorrTemplate2]]
 * [[couplingCorrection2-skewResponse0Template]]
-* [[couplingCorrection2skewResponseCPTemplate]]
+* [[couplingCorrection2-skewResponseCPTemplate]]
 * [[cwiggler1]]
 * [[cwiggler2]]
 * [[DATuneScan]]
