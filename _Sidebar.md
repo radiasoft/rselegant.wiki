@@ -19,6 +19,7 @@
 * [[couplingCorrection1-couplingCorrTemplate]]
 * [[couplingCorrection1-etayCorrTemplate]]
 * [[couplingCorrection1-skewResponseTemplate]]
+* [[couplingCorrection2-aps]]
 * [[couplingCorrection2-couplingCorrTemplate1]]
 * [[couplingCorrection2-couplingCorrTemplate2]]
 * [[couplingCorrection2-skewResponse0Template]]
