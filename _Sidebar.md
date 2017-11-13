@@ -110,7 +110,9 @@
 * [[spectrometer1]]
 * [[staticPlusDynamicErrors-run1]]
 * [[staticPlusDynamicErrors-run2]]
-* [[transportLineAcceptance]]
+* [[transportLineAcceptance-energy]]
+* [[transportLineAcceptance-horizontal]]
+* [[transportLineAcceptance-scan]]
 * [[transportLineHigherOrderDispersion]]
 * [[twissDerivatives]]
 
