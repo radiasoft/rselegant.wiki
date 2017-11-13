@@ -34,6 +34,22 @@ It's just like working in any Linux terminal with bash, but you don't have any X
 
 and everything uploaded via the JupyterHub interface will appear within that directory.  However, you are free to 'cd' upward and create other directories. You can also 'scp' files to/from other computers.
 
+'elegant' is pre-installed on the Jupyter server, but you need to get copies of the example input and configuration files. One good way to do that is to clone this GitHub repository with the following command:
+
+     git clone https://github.com/radiasoft/elegant.git
+
+You can then find the examples as follows:
+
+     cd elegant/examples
+     ls
+     cd alphaMagnet
+     ls
+     elegant compress.ele
+
+If you want to be notified of what's going on with the Jupyter server, then 'watch' [the GitHub repository](https://github.com/radiasoft/jupyter.radiasoft.org)
+
+If you have questions or want to report problems, then please [create a GitHub 'issue'](https://github.com/radiasoft/jupyter.radiasoft.org/issues) by selecting the green 'New issue' button.
+
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
 
