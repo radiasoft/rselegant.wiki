@@ -1,6 +1,6 @@
 **Official examples**
 * [[alphaMagnet]]
-* [[APSRing]]
+* [[APSRing-beamMoments]]
 * [[beamSizeMatch1]]
 * [[bendErrors]]
 * [[betaMatching]]
