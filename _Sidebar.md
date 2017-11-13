@@ -104,7 +104,7 @@
 * [[rfDeflectingCavity]]
 * [[RFTMEZ0]]
 * [[scanParameters1]]
-* [[scriptElement]]
+* [[scriptElement-mergeBeams]]
 * [[SPEAR3]]
 * [[spectrometer1]]
 * [[staticPlusDynamicErrors]]
