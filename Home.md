@@ -1,5 +1,7 @@
 ## Run the `elegant` examples from a GUI
-We present here the full suite of official 'elegant' example simulations.
+We present here the full suite of official `elegant` example simulations.
+
+These examples are available [directly from the development team](https://www1.aps.anl.gov/accelerator-operations-physics/software). Search the page for 'example files and scripts' to quickly find the link.
 
 Each example will be imported into the [Sirepo](http://sirepo.com) implementation of `elegant`, with a browser-based GUI to enable immediate use of the code and instantaneous sharing with colleagues.
 
@@ -8,7 +10,7 @@ To date, only a small fraction of the examples have been imported into Sirepo; h
 Select examples that interest you, from the sidebar along the right -->
 
 ## Run the `elegant` examples from the command line
-If you prefer to work from the command line, then you can execute the 'elegant' examples from our [JupyterHub server](https://jupyter.radiasoft.org)
+If you prefer to work from the command line, then you can execute the `elegant` examples from our [JupyterHub server](https://jupyter.radiasoft.org)
 
 You have to authorize the server with GitHub so it can verify your identity and provide a simulation work space that persists when you login again from any computer or browser. The server acquires and saves your GitHub username, but never sees your password.
 
