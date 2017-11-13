@@ -32,9 +32,9 @@ Anyone is welcome to give it a try and document their efforts here:
 
 
 ## Explanatory notes
-Example of using moments calculation for the APS ring with quadrupole errors and tilts.  
+Example of how to fit initial twiss parameters and emittances to "measured" beam sizes at a series of screens.
 
-     Example by M. Borland and V. Sajaev (APS).
+     M. Borland, ANL, 9/2010.
 
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
