@@ -9,6 +9,8 @@ To date, only a small fraction of the examples have been imported into Sirepo; h
 
 Select examples that interest you, from the sidebar along the right -->
 
+This wiki can be edited by anyone. We encourage the `elegant` user community to make changes that will improve the quality of this repository. :smile:
+
 ## Run the `elegant` examples from the command line
 If you prefer to work from the command line, then you can execute the `elegant` examples from our [JupyterHub server](https://jupyter.radiasoft.org)
 
