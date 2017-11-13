@@ -9,7 +9,9 @@ Files imported without error.
 Execution has not been tested!
 
 ## Explanatory notes
+Example of using moments calculation for the APS ring with quadrupole errors and tilts.  
 
+     Example by M. Borland and V. Sajaev (APS).
 
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
