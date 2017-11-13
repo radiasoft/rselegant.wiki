@@ -1,4 +1,4 @@
-**Official examples**
+**The suite of 'elegant' examples**
 * [[alphaMagnet]]
 * [[APSRing-beamMoments]]
 * [[beamSizeMatch1]]
