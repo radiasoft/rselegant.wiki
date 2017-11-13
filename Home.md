@@ -16,9 +16,21 @@ When you first login, you might see the following screen. If so, just select 'My
 
 ![Screenshot1](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_01.png)
 
+After that, you should see something like the following, except that there will be no files or folders present:
+
 ![Screenshot2](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_02.png)
 
+To upload a Jupyter notebook (aka IPython notebook), or a Python script, or any kind of file at all, click on the 'Upload' button to browse your local computer for files.
+
+To create a subdirectory for organizing your files and notebooks, click on the 'New' button and then select 'Folder'. If you want to rename, delete or move a file or folder, then select the box to its left, which will cause the necessary buttons to appear in the upper-left region of your browser.
+
+To work from the command line in a bash terminal, click on the 'New' button and select 'Terminal'. The terminal window will open in a new tab of your browser, looking something like the following.
+
 ![Screenshot3](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_03.png)
+
+It's just like working in any Linux terminal with bash, but you don't have any X11 features. The working directory is 
+     /home/vagrant/jupyter/ 
+and everything uploaded via the JupyterHub interface will appear within that directory.  However, you are free to 'cd' upward and create other directories. You can also 'scp' files to/from other computers.
 
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
