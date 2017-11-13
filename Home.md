@@ -12,9 +12,9 @@ Select examples that interest you, from the sidebar along the right -->
 ## Run the `elegant` examples from the command line
 If you prefer to work from the command line, then you can execute the `elegant` examples from our [JupyterHub server](https://jupyter.radiasoft.org)
 
-You have to authorize the server with GitHub so it can verify your identity and provide a simulation work space that persists when you login again from any computer or browser. The server acquires and saves your GitHub username, but never sees your password.
+You have to authorize the server with GitHub so it can verify your identity and provide a simulation workspace that persists when you login again from any computer or browser. The server acquires and saves your GitHub username, but never sees your password. RadiaSoft does not use your GitHub username for any purpose other than to identify you when you login to our JupyterHub server.
 
-When you first login, you might see the following screen. If so, just select 'My Server' to activate your personal instance of the Jupyter server.
+When you first login, you might see the following screen. If so, just select 'My Server' to activate your personal instance of the server, which provides access to many pre-installed accelerator and radiation codes (Elegant, Warp, Synergia, Opal, Genesis, SRW and Shadow).
 
 ![Screenshot1](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_01.png)
 
@@ -36,7 +36,7 @@ It's just like working in any Linux terminal with bash, but you don't have any X
 
 and everything uploaded via the JupyterHub interface will appear within that directory.  However, you are free to 'cd' upward and create other directories. You can also 'scp' files to/from other computers.
 
-`elegant` is pre-installed on the Jupyter server, but you need to get copies of the example input and configuration files. One good way to do that is to clone this GitHub repository with the following command:
+`elegant` is pre-installed on the JupyterHUb server, but you need to get copies of the example input and configuration files. One good way to do that is to clone this GitHub repository with the following command:
 
      git clone https://github.com/radiasoft/elegant.git
 
@@ -55,16 +55,16 @@ If you don't know how to post-process or visualize `elegant` output data, then i
 ## Support
 For assistance with using `elegant` via the Sirepo-based GUI, please [create a GitHub issue](https://github.com/radiasoft/sirepo/issues) by clicking on the green 'New issue' button.
 
-If you want to be notified of what's going on with the Jupyter server, then 'watch' [the GitHub repository](https://github.com/radiasoft/jupyter.radiasoft.org).
+If you want to be notified of what's going on with the JupyterHub server (i.e. problems identified, problems solved, code versions updated, etc.), then please 'watch' [the GitHub repository](https://github.com/radiasoft/jupyter.radiasoft.org).
 
-If you have questions or want to report problems with the Jupyter server, then please [create a GitHub issue](https://github.com/radiasoft/jupyter.radiasoft.org/issues) by selecting the green 'New issue' button.
+If you have questions or want to report problems with the JupyterHub server, then please [create a GitHub issue](https://github.com/radiasoft/jupyter.radiasoft.org/issues) by selecting the green 'New issue' button.
 
 If you have problems or questions that you do not want to address in a public forum, then please send us an email to support@radiasoft.net (but we do encourage public dialogue).
 
 ## Funding Acknowledgements
 Support for the development and maintenance of `elegant` is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
 
-Sirepo and Jupyter server development has been supported by the U.S. Department of Energy, Office of Science, under multiple awards, including:
+Sirepo and JupyterHub server development has been supported by the U.S. Department of Energy, Office of Science, under multiple awards, including:
 
       DE-SC0006284, DE-SC0011340, DE-SC0011237, DE-SC0013855,
       DE-SC0015209, DE-SC0015897, DE-SC0017161, DE-SC0017162,
