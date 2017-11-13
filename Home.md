@@ -14,6 +14,11 @@ You have to authorize the server with GitHub so it can verify your identity and 
 
 When you first login, you might see the following screen. If so, just select 'My Server' to activate your personal instance of the Jupyter server.
 
+![Screenshot1](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_01.png)
+
+![Screenshot2](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_02.png)
+
+![Screenshot3](https://github.com/radiasoft/images/blob/master/jupyter/jupyter_instructions_screenshot_03.png)
 
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
