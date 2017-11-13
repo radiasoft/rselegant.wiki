@@ -1,6 +1,7 @@
-### Welcome to the 'elegant' wiki!
+## Purpose
+We present here the full suite of official 'elegant' example simulations. 
 
-### Please select the topic of interest from the sidebar to your right -->
+Select examples that interest you, from the sidebar along the right -->
 
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
