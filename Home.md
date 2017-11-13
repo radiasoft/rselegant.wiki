@@ -1,6 +1,6 @@
-## Welcome to the 'elegant' wiki!
+### Welcome to the 'elegant' wiki!
 
-## Please select the topic of interest from the sidebar to your right.
+### Please select the topic of interest from the sidebar to your right -->
 
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
