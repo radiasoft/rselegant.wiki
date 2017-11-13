@@ -13,6 +13,14 @@ Example of using moments calculation for the APS ring with quadrupole errors and
 
      Example by M. Borland and V. Sajaev (APS).
 
+## Running from the command line
+If this example is not yet supported with a Sirepo GUI, or if you prefer to run `elegant` via the command line, then you can [find instructions on the main page of this wiki](https://github.com/radiasoft/elegant/wiki).
+
+## Support
+For assistance with using `elegant` via the Sirepo-based GUI, please [create a GitHub issue](https://github.com/radiasoft/sirepo/issues) by clicking on the green 'New issue' button.
+
+If you have problems or questions that you do not want to address in a public forum, then please send us an email to support@radiasoft.net (but we do encourage public dialogue).
+
 ## Funding Acknowledgements
 Support for the development and maintenance of 'elegant' is provided by the US Department of Energy, Office of Science, Office of Basic Energy Sciences, through it's support of Argonne National Laboratory and the Advanced Photon Source.
 
