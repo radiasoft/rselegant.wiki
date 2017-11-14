@@ -9,7 +9,8 @@ https://beta.sirepo.com/elegant#/lattice/le5mJbdp
     The *.ele and *.lte files seem to have uploaded correctly.
     The shell script 'track' cannot be emulated in the Sirepo GUI.
     Therefore, we cannot look at the relevant data.
-    A [GitHub issue has been created](https://github.com/radiasoft/sirepo/issues/966).
+
+A [GitHub issue has been created](https://github.com/radiasoft/sirepo/issues/966).
 
 ## Explanatory notes
     Tracks off-momentum particles to determine the chromaticity, and compares to twiss parameter computation.
