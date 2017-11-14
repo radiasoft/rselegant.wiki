@@ -9,6 +9,7 @@ https://beta.sirepo.com/elegant#/source/4evh7EQk
     The run.ele and par.lte files were imported.
     The latter resulted in a request to upload a dynamically generated file, which is not possible.
     See [GitHub issue #959](https://github.com/radiasoft/sirepo/issues/959)
+    Unfortunately, the simulation cannot run -- it gets 'bad gateway' errors.
 
 ## Explanatory notes
     Example of simple chromaticity correction with two families.  
