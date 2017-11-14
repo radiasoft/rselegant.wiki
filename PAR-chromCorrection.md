@@ -11,7 +11,8 @@ https://beta.sirepo.com/elegant#/source/4evh7EQk
     See [GitHub issue #959](https://github.com/radiasoft/sirepo/issues/959)
 
 ## Explanatory notes
-    Example of simple chromaticity correction with two families.  We also illustrate use of saving/loading a parameter file to bring the chromaticity solution into a new run.
+    Example of simple chromaticity correction with two families.  
+    We also illustrate use of saving/loading a parameter file to bring the chromaticity solution into a new run.
     
     Example by M. Borland, ANL.
 
