@@ -3,13 +3,16 @@ https://github.com/radiasoft/elegant/tree/master/examples/PAR/chromTracking
 https://github.com/radiasoft/elegant/blob/master/examples/PAR/Notebook
 
 ## Sirepo simulation (make your own copy and start simulating!)
-Not yet available.
+https://beta.sirepo.com/elegant#/lattice/le5mJbdp
 
 ## Status of the example, as implemented in Sirepo for cloud computing
-    TBD...
+    The *.ele and *.lte files seem to have uploaded correctly.
+    The shell script 'track' cannot be emulated in the Sirepo GUI.
+    Therefore, we cannot look at the relevant data.
+    A [GitHub issue has been created](https://github.com/radiasoft/sirepo/issues/966).
 
 ## Explanatory notes
-    None provided.
+    Tracks off-momentum particles to determine the chromaticity, and compares to twiss parameter computation.
 
 ## Running from the command line
 If this example is not yet supported with a Sirepo GUI, or if you prefer to run `elegant` via the command line, then you can [find instructions on the main page of this wiki](https://github.com/radiasoft/elegant/wiki).
