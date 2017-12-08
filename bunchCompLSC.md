@@ -2,7 +2,7 @@
 https://github.com/radiasoft/elegant/tree/master/examples/bunchCompLSC
 
 ## Sirepo simulation (make your own copy and start simulating!)
-https://beta.sirepo.com/elegant#/source/h1Kb4pCb
+https://beta.sirepo.com/elegant#/source/60qWf9S0
 
 ## Status of the example, as implemented in Sirepo for cloud computing
 Files have been been imported successfully.
