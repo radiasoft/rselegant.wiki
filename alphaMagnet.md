@@ -5,8 +5,7 @@ https://github.com/radiasoft/elegant/tree/master/examples/alphaMagnet
 https://beta.sirepo.com/elegant#/source/nwZJDWHo
 
 ## Status of the example, as implemented in Sirepo for cloud computing
-Failure to import SDDS particle file.
-See [Sirepo issue #956](https://github.com/radiasoft/sirepo/issues/956)
+Working correctly.
 
 ## Explanatory notes
 This is a simple example of optimizing a system by tracking a beam. We use a beam generated with the rf gun simulation program spiffe, for the APS thermionic rf gun.  We track through a drift space with an alpha magnet.  The alpha magnet strength and drift length are optimized to minimize the bunch length.
